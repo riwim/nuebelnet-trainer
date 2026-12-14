@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Skizze zu Schritt 2">
+  <style>
+    .l { fill: none; stroke: #1f2933; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .f { fill: #1f2933; }
+    .a { fill: none; stroke: #c2410c; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .af { fill: #c2410c; }
+    .t { fill: #6b7280; font: 13px sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .l { stroke: #e5e7eb; } .f { fill: #e5e7eb; }
+      .a { stroke: #fb923c; } .af { fill: #fb923c; } .t { fill: #9ca3af; }
+    }
+  </style>
+  <rect class="l" x="40" y="60" width="90" height="120" rx="14"/><rect class="l" x="54" y="74" width="62" height="44" rx="4"/><circle class="l" cx="68" cy="146" r="12"/><circle class="f" cx="104" cy="146" r="6"/><rect class="l" x="110" y="16" width="10" height="44" rx="4"/><rect class="l" x="220" y="50" width="64" height="120" rx="10"/><line class="l" x1="244" y1="158" x2="260" y2="158"/><path class="a" d="M150 95 h55 m-10 -10 l10 10 l-10 10"/><path class="a" d="M244 80 l16 14 l-8 7 v-30 l8 7 l-16 14"/><text class="t" x="57" y="105">• • • •</text>
+  <text class="t" x="316" y="196" text-anchor="end">Skizze, Foto folgt</text>
+</svg>

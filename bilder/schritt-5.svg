@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Skizze zu Schritt 5">
+  <style>
+    .l { fill: none; stroke: #1f2933; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .f { fill: #1f2933; }
+    .a { fill: none; stroke: #c2410c; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .af { fill: #c2410c; }
+    .t { fill: #6b7280; font: 13px sans-serif; }
+    @media (prefers-color-scheme: dark) {
+      .l { stroke: #e5e7eb; } .f { fill: #e5e7eb; }
+      .a { stroke: #fb923c; } .af { fill: #fb923c; } .t { fill: #9ca3af; }
+    }
+  </style>
+  <path class="l" d="M90 50 h120 a12 12 0 0 1 12 12 v50 a12 12 0 0 1 -12 12 h-70 l-20 20 v-20 h-30 a12 12 0 0 1 -12 -12 v-50 a12 12 0 0 1 12 -12 z"/><path class="a" d="M125 86 l16 16 l32 -34"/>
+  <text class="t" x="316" y="196" text-anchor="end">Skizze, Foto folgt</text>
+</svg>
