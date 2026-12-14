@@ -36,8 +36,8 @@ const inhalt = {
     {
       nr: 1,
       titel: 'Antenne dran, dann einschalten',
-      satz: 'Schraub die Antenne oben fest und schieb dann den Schalter an der Seite nach oben.',
-      hilfe: 'Schalte nie ohne Antenne ein, das kann das Funkteil beschädigen. Bleibt das Display dunkel, lade zuerst den Akku (Schritt 6).',
+      satz: 'Schraub die Antenne oben fest, gerade nach oben und nicht geknickt. Dann schieb den Schalter an der Seite nach oben.',
+      hilfe: 'Schalte nie ohne Antenne ein, das kann das Funkteil beschädigen. Bleibt das Display dunkel, lade zuerst den Akku (letzter Schritt).',
       ort: 'Gerät',
       bild: './bilder/schritt-1.svg',
     },
@@ -52,34 +52,42 @@ const inhalt = {
     {
       nr: 3,
       titel: '„Ich bin da“ senden',
-      satz: 'Sende ein Advert, damit die anderen dich im Netz sehen.',
-      hilfe: 'Ein Advert ist dein „Ich bin da“-Signal. Es geht in der App oder am Gerät auf der Advert-Seite (mit dem Joystick hinblättern und drücken). Art des Adverts: {Advert-Typ, Zero Hop oder Flooded}.',
-      ort: 'App oder Gerät',
+      satz: 'Blättere am Gerät mit dem Joystick zur Seite „advert“ und drück ihn.',
+      hilfe: 'Ein Advert ist dein „Ich bin da“-Signal. Damit sehen die anderen dein Gerät im Netz.',
+      ort: 'Gerät',
       bild: './bilder/schritt-3.svg',
     },
     {
       nr: 4,
-      titel: 'Nachricht an die Funktioner',
-      satz: 'Öffne in der App den Kanal „NuebelNet Funktioner“, lies die Nachrichten und schreib eine kurze Nachricht.',
-      hilfe: 'Schreib nicht in „Public“, dort lesen alle mit. Fehlt der Kanal, ist dein Gerät nicht fertig eingerichtet: Melde dich bei {Ansprechpartner als Rolle}.',
-      ort: 'App',
+      titel: 'Repeater suchen',
+      satz: 'Blättere weiter zur Seite „discover“ und drück den Joystick. Nach kurzer Zeit zeigt das Display die Repeater in deiner Nähe.',
+      hilfe: 'Ein Repeater ist eine feste Funkstation, die Nachrichten weitergibt. Siehst du mindestens einen, bist du im NuebelNet. Siehst du keinen, stell das Gerät höher und freier, zum Beispiel ans Fenster, und such noch einmal.',
+      ort: 'Gerät',
       bild: './bilder/schritt-4.svg',
     },
     {
       nr: 5,
-      titel: 'Ist sie angekommen?',
-      satz: '{Woran man in der App erkennt, dass eine Kanalnachricht gehört wurde}',
-      hilfe: '{Was tun ohne Zustellanzeige}',
+      titel: 'Nachricht an die Funktioner',
+      satz: 'Öffne in der App den Kanal „NuebelNet Funktioner“, lies die Nachrichten und schreib eine kurze Nachricht.',
+      hilfe: 'Schreiben geht nur in der App. Schreib nicht in „Public“, dort lesen alle mit. Fehlt der Kanal, ist dein Gerät nicht fertig eingerichtet: Melde dich bei {Ansprechpartner als Rolle}.',
       ort: 'App',
       bild: './bilder/schritt-5.svg',
     },
     {
       nr: 6,
+      titel: 'Ist sie angekommen?',
+      satz: 'Schau unter deine Nachricht: Steht dort „1 Repeat empfangen“ oder mehr, hat das Netz sie weitergegeben.',
+      hilfe: 'Ob jemand sie gelesen hat, zeigt die App bei Kanälen nicht. Nur Direktnachrichten an eine Person zeigen „Zugestellt“ oder „Fehlgeschlagen“. Kommt kein Repeat, such noch einmal nach Repeatern (Schritt 4) und schick die Nachricht dann neu.',
+      ort: 'App',
+      bild: './bilder/schritt-6.svg',
+    },
+    {
+      nr: 7,
       titel: 'Akku laden',
       satz: 'Lade den Companion mit einem normalen Handy-Ladegerät über USB-C: Rot heißt „lädt“, Blau heißt „voll“.',
-      hilfe: 'Ein voller Akku hält mehrere Tage. Den Ladestand siehst du {Wo der Ladestand am Gerät oder in der App angezeigt wird}.',
+      hilfe: 'Ein voller Akku hält mehrere Tage. Den Ladestand zeigt das Batteriesymbol oben rechts im Display.',
       ort: 'Gerät',
-      bild: './bilder/schritt-6.svg',
+      bild: './bilder/schritt-7.svg',
     },
   ],
 
@@ -92,10 +100,10 @@ const inhalt = {
         {
           text: 'Sofort in der App eine Nachricht schreiben.',
           richtig: false,
-          erklaerung: 'Noch nicht: Erst muss das Gerät an, gekoppelt und mit einem Advert im Netz sichtbar sein.',
+          erklaerung: 'Noch nicht: Erst muss das Gerät an, gekoppelt, mit einem Advert sichtbar sein und einen Repeater erreichen.',
         },
         {
-          text: 'Antenne prüfen, einschalten, koppeln, Advert senden.',
+          text: 'Antenne prüfen, einschalten, koppeln, Advert senden, Repeater suchen.',
           richtig: true,
           erklaerung: 'Genau. Erst sichtbar machen, dann schreiben.',
         },
@@ -153,7 +161,7 @@ const inhalt = {
     {
       id: 'keine-reaktion',
       titel: 'Keine Reaktion',
-      lage: 'Du hast geschrieben, aber niemand antwortet, und deine Nachricht scheint nicht anzukommen. Was hilft am ehesten?',
+      lage: 'Du hast geschrieben, aber niemand antwortet, und unter deiner Nachricht steht kein Repeat. Was hilft am ehesten?',
       antworten: [
         {
           text: 'Die MeshCore-App löschen und neu installieren.',
@@ -161,9 +169,9 @@ const inhalt = {
           erklaerung: 'Ohne Internet bekommst du die App nicht zurück. Das Problem ist meist die Funkverbindung, nicht die App.',
         },
         {
-          text: 'Noch ein Advert senden und einen besseren Standort suchen: höher, freier, ans Fenster.',
+          text: 'Am Gerät mit „discover“ nach Repeatern suchen und, wenn keiner kommt, höher und freier stehen, zum Beispiel ans Fenster.',
           richtig: true,
-          erklaerung: 'Richtig. Funk braucht freie Sicht. Danach die Nachricht noch einmal schicken. {Verabredeter Weg, sobald es Meldeverabredungen gibt}',
+          erklaerung: 'Richtig. Ohne Repeater kommt nichts an, und Funk braucht freie Sicht. Danach die Nachricht einmal neu schicken. {Verabredeter Weg, sobald es Meldeverabredungen gibt}',
         },
         {
           text: 'Die Nachricht zwanzigmal hintereinander schicken.',
@@ -195,6 +203,21 @@ const inhalt = {
       ],
     },
   ],
+
+  karte: {
+    titel: 'Notfallkarte Companion',
+    unter: 'MeshCore im NuebelNet, für Funktioner',
+    warnung: 'Nie ohne Antenne einschalten!',
+    merksaetzeTitel: 'Wenn es hakt',
+    merksaetze: [
+      { titel: 'Richtiger Kanal', text: 'Nur in „NuebelNet Funktioner“ schreiben, nicht in „Public“.' },
+      { titel: 'Angekommen?', text: '„Repeat empfangen“ unter deiner Nachricht heißt: Das Netz hat sie weitergegeben.' },
+      { titel: 'Kein Repeat?', text: 'Am Gerät „discover“ drücken. Kein Repeater? Höher und freier stehen, dann einmal neu senden.' },
+    ],
+    trainer: 'Trainer zum Üben, direkt im Browser ohne Installation:',
+    trainerCode: '{QR-Code zum Trainer}',
+    prototyp: 'Prototyp, Inhalte in Abstimmung',
+  },
 
   ende: {
     titel: 'Du bist bereit',

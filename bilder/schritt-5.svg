@@ -10,6 +10,6 @@
       .a { stroke: #fb923c; } .af { fill: #fb923c; } .t { fill: #9ca3af; }
     }
   </style>
-  <path class="l" d="M90 50 h120 a12 12 0 0 1 12 12 v50 a12 12 0 0 1 -12 12 h-70 l-20 20 v-20 h-30 a12 12 0 0 1 -12 -12 v-50 a12 12 0 0 1 12 -12 z"/><path class="a" d="M125 86 l16 16 l32 -34"/>
+  <rect class="l" x="128" y="40" width="64" height="120" rx="10"/><line class="l" x1="152" y1="148" x2="168" y2="148"/><path class="a" d="M150 70 h60 a8 8 0 0 1 8 8 v24 a8 8 0 0 1 -8 8 h-40 l-12 12 v-12 h-8 a8 8 0 0 1 -8 -8 v-24 a8 8 0 0 1 8 -8 z"/><line class="l" x1="150" y1="84" x2="200" y2="84"/><line class="l" x1="150" y1="96" x2="186" y2="96"/>
   <text class="t" x="316" y="196" text-anchor="end">Skizze, Foto folgt</text>
 </svg>
