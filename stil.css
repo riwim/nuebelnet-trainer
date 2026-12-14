@@ -176,6 +176,17 @@ details p { margin-top: 0.25rem; }
   font-size: 0.95rem;
 }
 
+.offline {
+  font-size: 0.9rem;
+  color: var(--leise);
+  margin: -0.25rem 0 1rem;
+}
+
+.offline-bereit {
+  color: var(--gut);
+  font-weight: 600;
+}
+
 .prototyp {
   display: inline-block;
   background: var(--platzhalter);

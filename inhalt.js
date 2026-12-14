@@ -21,8 +21,15 @@ const inhalt = {
   },
 
   installHinweis: {
-    ios: 'Tipp: Leg den Trainer auf deinen Home-Bildschirm, dann geht er auch ohne Internet. In Safari unten auf Teilen tippen, dann ‚Zum Home-Bildschirm‘.',
-    android: 'Tipp: Installier den Trainer, dann geht er auch ohne Internet. Im Chrome-Menü (drei Punkte) ‚App installieren‘ wählen.',
+    ios: 'Tipp: Leg den Trainer auf deinen Home-Bildschirm, dann geht er auch ohne Internet. In Safari unten auf Teilen tippen, dann ‚Zum Home-Bildschirm‘. Danach den Trainer einmal mit Internet über das neue Symbol öffnen.',
+    android: 'Tipp: Installier den Trainer, dann geht er auch ohne Internet. Im Chrome-Menü (drei Punkte) ‚App installieren‘ wählen. Danach den Trainer einmal mit Internet über das neue Symbol öffnen.',
+  },
+
+  offline: {
+    bereit: 'Offline bereit ✓',
+    vorbereitung: 'Wird für den Offline-Betrieb vorbereitet …',
+    nicht: 'Offline nicht verfügbar, bitte mit Internet nutzen.',
+    'erst-installieren': 'Offline bereit erst nach dem Ablegen auf dem Home-Bildschirm (siehe Tipp).',
   },
 
   schritte: [

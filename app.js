@@ -3,7 +3,7 @@ import inhalt from './inhalt.js';
 import {
   bildschirme, weiter, zurueck, bewerte, ladePosition, speicherePosition, positionAusAdresse,
 } from './ablauf.js';
-import { installHinweis } from './umgebung.js';
+import { installHinweis, offlineStatus } from './umgebung.js';
 import { zeige } from './ansicht.js';
 
 const liste = bildschirme(inhalt);
@@ -26,6 +26,7 @@ const zustand = {
   lageAntwort: null,
   hinweis: installHinweis(navigator.userAgent, istInstalliert),
   anzahl,
+  offline: null,
 };
 
 function gehe(position, { fokus = true } = {}) {
@@ -64,8 +65,35 @@ document.getElementById('herausgeber').textContent = inhalt.herausgeber;
 document.getElementById('stand').textContent = `Stand ${inhalt.stand}`;
 gehe(zustand.position, { fokus: false });
 
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('./sw.js').catch(() => {
-    // Ohne Service Worker läuft der Trainer weiter, nur nicht offline.
+async function pruefeOffline() {
+  const unterstuetzt = 'serviceWorker' in navigator && 'caches' in window;
+  let cacheDa = false;
+  if (unterstuetzt) {
+    try {
+      cacheDa = (await caches.keys()).some((name) => name.startsWith('nuebelnet-trainer-'));
+    } catch {
+      cacheDa = false;
+    }
+  }
+  const status = offlineStatus({
+    unterstuetzt,
+    kontrolliert: unterstuetzt && navigator.serviceWorker.controller !== null,
+    cacheDa,
+    iosBrowser: zustand.hinweis === 'ios',
   });
+  if (status !== zustand.offline) {
+    zustand.offline = status;
+    if (liste[zustand.position].typ === 'start') zeichne();
+  }
 }
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.addEventListener('controllerchange', pruefeOffline);
+  navigator.serviceWorker.register('./sw.js')
+    .then(() => navigator.serviceWorker.ready)
+    .then(pruefeOffline)
+    .catch(() => {
+      // Ohne Service Worker läuft der Trainer weiter, nur nicht offline.
+    });
+}
+pruefeOffline();

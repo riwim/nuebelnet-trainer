@@ -41,6 +41,9 @@ function startAnsicht(inhalt, aktionen, zustand) {
     text('h1', start.titel),
     text('p', start.satz),
     zustand.hinweis !== 'keiner' ? text('p', installHinweis[zustand.hinweis], { class: 'hinweis' }) : null,
+    zustand.offline
+      ? el('p', { class: `offline offline-${zustand.offline}`, role: 'status' }, inhalt.offline[zustand.offline])
+      : null,
     el('h2', { class: 'ort' }, start.vorbereitungTitel),
     el('ul', { class: 'liste' }, start.vorbereitung.map((punkt) => text('li', punkt))),
     el('button', { class: 'knopf', type: 'button', onclick: aktionen.weiter }, start.los),
