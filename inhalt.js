@@ -36,7 +36,7 @@ const inhalt = {
     {
       nr: 1,
       titel: 'Antenne dran, dann einschalten',
-      satz: 'Schraub die Antenne oben fest, gerade nach oben und nicht geknickt. Dann schieb den Schalter an der Seite nach oben.',
+      satz: 'Schraub die Antenne oben fest, gerade nach oben und nicht geknickt. Dann schieb den Schalter links an der Seite (von vorne gesehen) nach oben.',
       hilfe: 'Schalte nie ohne Antenne ein, das kann das Funkteil beschädigen. Bleibt das Display dunkel, lade zuerst den Akku (letzter Schritt).',
       ort: 'Gerät',
       bild: './bilder/schritt-1.svg',
@@ -69,7 +69,7 @@ const inhalt = {
       nr: 5,
       titel: 'Nachricht an die Funktioner',
       satz: 'Öffne in der App den Kanal „NuebelNet Funktioner“, lies die Nachrichten und schreib eine kurze Nachricht.',
-      hilfe: 'Schreiben geht nur in der App. Schreib nicht in „Public“, dort lesen alle mit. Fehlt der Kanal, ist dein Gerät nicht fertig eingerichtet: Melde dich bei {Ansprechpartner als Rolle}.',
+      hilfe: 'Schreiben geht nur in der App. Schreib nicht in „Public“, dort lesen alle mit. Fehlt der Kanal, ist dein Gerät nicht fertig eingerichtet: Melde dich beim Bürgermeister.',
       ort: 'App',
       bild: './bilder/schritt-5.svg',
     },

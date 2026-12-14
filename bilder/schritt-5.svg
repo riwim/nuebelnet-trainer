@@ -1,15 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Skizze zu Schritt 5">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="Skizze zu Schritt 5: Im Kanal NuebelNet Funktioner schreiben und senden">
   <style>
-    .l { fill: none; stroke: #1f2933; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
-    .f { fill: #1f2933; }
-    .a { fill: none; stroke: #c2410c; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-    .af { fill: #c2410c; }
-    .t { fill: #6b7280; font: 13px sans-serif; }
+    .k-ln { fill: none; stroke: #374151; stroke-width: 1.4; stroke-linejoin: round; }
+    .k-fl { fill: #d1d5db; stroke: #374151; stroke-width: 1.2; }
+    .k-fl2 { fill: #9ca3af; }
+    .k-dn { fill: none; stroke: #4b5563; stroke-width: 1.2; stroke-linecap: round; }
+    .k-knopf { fill: #4b5563; }
+    .k-disp { fill: #111827; }
+    .k-disptx { fill: #e5e7eb; }
+    .k-dispstr { fill: none; stroke: #e5e7eb; stroke-width: 1.2; }
+    .k-scr { fill: #ffffff; stroke: #374151; stroke-width: 1.2; }
+    .k-blase { fill: #e5e7eb; }
+    .k-tx { fill: #374151; }
+    .k-akz { fill: none; stroke: #c2410c; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+    .k-akzd { fill: none; stroke: #c2410c; stroke-width: 1.4; }
+    .k-akzf { fill: #c2410c; }
+    .k-akztx { fill: #c2410c; font-weight: 700; }
+    .k-hint { fill: #ffffff; }
+    .k-leit { fill: none; stroke: #6b7280; stroke-width: 1; stroke-dasharray: 3 2; }
+    .k-mono { font: 10.5px ui-monospace, Menlo, Consolas, monospace; }
+    .k-mini { font: 5px ui-monospace, Menlo, Consolas, monospace; }
+    .k-lbl { font: 10.5px system-ui, -apple-system, "Segoe UI", sans-serif; }
     @media (prefers-color-scheme: dark) {
-      .l { stroke: #e5e7eb; } .f { fill: #e5e7eb; }
-      .a { stroke: #fb923c; } .af { fill: #fb923c; } .t { fill: #9ca3af; }
+      .k-ln { stroke: #e5e7eb; } .k-fl { fill: #4b5563; stroke: #e5e7eb; } .k-fl2 { fill: #6b7280; }
+      .k-dn { stroke: #d1d5db; } .k-knopf { fill: #d1d5db; } .k-disp { fill: #030712; }
+      .k-scr { fill: #111827; stroke: #e5e7eb; } .k-blase { fill: #374151; } .k-tx { fill: #e5e7eb; }
+      .k-akz, .k-akzd { stroke: #fb923c; } .k-akzf { fill: #fb923c; } .k-akztx { fill: #fb923c; }
+      .k-hint { fill: #1f2328; } .k-leit { stroke: #9ca3af; }
+    }
+    @media print {
+      .k-fl { fill: #e5e7eb; stroke: #111827; } .k-fl2 { fill: #c4c8cf; }
+      .k-disp { fill: #ffffff; stroke: #111827; stroke-width: 1.2; } .k-disptx { fill: #111827; } .k-dispstr { stroke: #111827; }
+      .k-akz, .k-akzd { stroke: #111827; } .k-akzf { fill: #111827; } .k-akztx { fill: #111827; }
     }
   </style>
-  <rect class="l" x="128" y="40" width="64" height="120" rx="10"/><line class="l" x1="152" y1="148" x2="168" y2="148"/><path class="a" d="M150 70 h60 a8 8 0 0 1 8 8 v24 a8 8 0 0 1 -8 8 h-40 l-12 12 v-12 h-8 a8 8 0 0 1 -8 -8 v-24 a8 8 0 0 1 8 -8 z"/><line class="l" x1="150" y1="84" x2="200" y2="84"/><line class="l" x1="150" y1="96" x2="186" y2="96"/>
-  <text class="t" x="316" y="196" text-anchor="end">Skizze, Foto folgt</text>
+  <rect class="k-fl" x="95" y="6" width="130" height="188" rx="12"/><rect class="k-scr" x="100" y="18" width="120" height="164" rx="4"/><rect class="k-fl2" x="150" y="11" width="20" height="3" rx="1.5"/><text class="k-tx k-lbl" x="104" y="35" style="font-size:9.5px">‹ NuebelNet Funktioner</text><path class="k-dn" d="M100 42 H220"/><rect class="k-blase" x="106" y="52" width="72" height="20" rx="8"/><text class="k-tx k-lbl" x="112" y="65" text-anchor="start">Alles ruhig?</text><rect class="k-akzf" x="146" y="80" width="68" height="20" rx="8"/><text class="k-hint k-lbl" x="152" y="93">Bei mir ok</text><rect class="k-akz" x="104" y="160" width="112" height="20" rx="10"/><text class="k-tx k-lbl" x="112" y="173" text-anchor="start">Nachricht …</text><path class="k-akzf" d="M198 164 L210 170 L198 176 Z"/><text class="k-tx k-lbl" x="242" y="174" text-anchor="start">schreiben und</text><text class="k-tx k-lbl" x="242" y="187" text-anchor="start">senden</text><path class="k-leit" d="M218 170 L240 172"/>
 </svg>
