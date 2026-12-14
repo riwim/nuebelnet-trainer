@@ -1,6 +1,6 @@
 // Service Worker: speichert beim ersten Besuch alle Dateien, danach läuft der Trainer offline.
-// Bei jeder inhaltlichen Änderung VERSION erhöhen, sonst bleibt die alte Fassung im Cache.
-const VERSION = 'v1';
+// VERSION ist ein Hash über alle ausgelieferten Dateien: nach Änderungen node scripts/version.mjs ausführen.
+const VERSION = 'b0122356372f';
 const CACHE = `nuebelnet-trainer-${VERSION}`;
 const DATEIEN = [
   './',

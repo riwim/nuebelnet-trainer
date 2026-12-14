@@ -81,7 +81,7 @@ function lageAnsicht(inhalt, index, aktionen, zustand) {
     text('p', lage.lage, { class: 'lage' }),
     el('div', { class: 'antworten' }, lage.antworten.map((a, i) => lageAntwortKnopf(a, i, aktionen, gewaehlt))),
     gewaehlt
-      ? text('p', gewaehlt.erklaerung, { class: `erklaerung ${gewaehlt.richtig ? 'richtig' : 'falsch'}`, role: 'status' })
+      ? text('p', gewaehlt.erklaerung, { class: `erklaerung ${gewaehlt.richtig ? 'richtig' : 'falsch'}`, role: 'status', tabindex: '-1' })
       : null,
     gewaehlt && gewaehlt.richtig
       ? el('button', { class: 'knopf', type: 'button', onclick: aktionen.weiter }, 'Weiter')

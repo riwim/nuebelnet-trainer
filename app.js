@@ -1,7 +1,7 @@
 // Verdrahtet Inhalt, Ablauf und Ansicht im Browser.
 import inhalt from './inhalt.js';
 import {
-  bildschirme, weiter, zurueck, bewerte, ladePosition, speicherePosition,
+  bildschirme, weiter, zurueck, bewerte, ladePosition, speicherePosition, positionAusAdresse,
 } from './ablauf.js';
 import { installHinweis } from './umgebung.js';
 import { zeige } from './ansicht.js';
@@ -18,16 +18,11 @@ function speicher() {
   }
 }
 
-function positionAusAnker() {
-  const zahl = Number.parseInt(location.hash.slice(1), 10);
-  return Number.isInteger(zahl) && zahl >= 0 && zahl < anzahl ? zahl : null;
-}
-
 const istInstalliert = window.matchMedia('(display-mode: standalone)').matches
   || window.navigator.standalone === true;
 
 const zustand = {
-  position: positionAusAnker() ?? ladePosition(speicher(), anzahl),
+  position: positionAusAdresse(window.location.search, anzahl) ?? ladePosition(speicher(), anzahl),
   lageAntwort: null,
   hinweis: installHinweis(navigator.userAgent, istInstalliert),
   anzahl,
@@ -37,7 +32,6 @@ function gehe(position, { fokus = true } = {}) {
   zustand.position = position;
   zustand.lageAntwort = null;
   speicherePosition(speicher(), position);
-  history.replaceState(null, '', `#${position}`);
   zeichne();
   if (fokus) {
     window.scrollTo(0, 0);
@@ -54,7 +48,10 @@ const aktionen = {
     const ergebnis = bewerte(inhalt.lagen[bildschirm.index], index);
     zustand.lageAntwort = { index, ...ergebnis };
     zeichne();
-    wurzel.querySelector('.erklaerung')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    // Fokus auf die Erklärung, damit Bildschirmleser sie vorlesen und Weiter direkt folgt.
+    const erklaerung = wurzel.querySelector('.erklaerung');
+    erklaerung?.focus({ preventScroll: true });
+    erklaerung?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
   },
 };
 

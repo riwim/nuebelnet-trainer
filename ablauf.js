@@ -50,3 +50,11 @@ export function speicherePosition(speicher, position) {
     // Gesperrter Speicher (z. B. Safari privat): Trainer läuft ohne Fortschritt weiter.
   }
 }
+
+// Nur für Screenshots: ?bild=N wählt beim Laden einen Bildschirm.
+export function positionAusAdresse(suche, anzahl) {
+  const wert = new URLSearchParams(suche).get('bild');
+  if (wert === null || !/^\d+$/.test(wert)) return null;
+  const zahl = Number(wert);
+  return zahl < anzahl ? zahl : null;
+}
